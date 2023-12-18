@@ -26,7 +26,7 @@ request.getDesiredCapabilities().setCapability(IOSMobileCapabilityType.BUNDLE_ID
 request.setAppiumEngine("XCUITest");
 ````
 
-## Page classes for app
+## Page classes for apps
 
 ### Classic
 
@@ -76,7 +76,7 @@ Please note: Sub elements with ``UiElement subElement = parentElement.find(By..)
 
 ### Pages with multiple implementations
 
-If you have different workflows between the Android and iOS app, you can implement OS specific page classes.
+If you have different workflows in the Android and iOS app, you can implement OS specific page classes.
 
 At runtime the correct page class is used.
 
