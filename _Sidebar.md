@@ -3,5 +3,3 @@
 * [Automate mobile apps](4%20MobileApps)
 * [Automate Windows apps with WinAppDriver](5%20WindowsApps)
 * [Experitest SeeTest module](6%20ExperitestSeeTest)
-
-(custom sidebar)
