@@ -1,14 +1,5 @@
 # Common usage
 
-<!-- TOC -->
-* [Common usage](#common-usage)
-  * [Dependencies](#dependencies)
-  * [Example](#example)
-  * [Properties](#properties)
-  * [Device filtering](#device-filtering)
-  * [AppiumDriverRequest](#appiumdriverrequest)
-<!-- TOC -->
-
 ## Dependencies
 
 Include the following dependency in your project.
@@ -52,11 +43,9 @@ Maven:
 </dependency>
 ```
 
-## Example
+## Use Appium features
 
-The Appium connector will register `mobile_chrome` and `mobile_safari` as available browser configurations for your `{browser}`
-value. Further the connector will provide the `AppiumDriverManager` that you can use to unlock appium related features on the
-implementation of `WebDriver` interface.
+The connector uses the `AppiumDriver` that you can use to unlock appium related features on the implementation of `WebDriver` interface.
 
 *Appium test class*
 
@@ -68,6 +57,7 @@ public class ExampleTest extends TesterraTest {
 
         WebDriver webDriver = WEB_DRIVER_MANAGER.getWebDriver();
         WEB_DRIVER_MANAGER.unwrapWebDriver(webDriver, AppiumDriver.class).ifPresent(appiumDriver -> {
+            // Use Appium driver specific methods
             appiumDriver.rotate(ScreenOrientation.LANDSCAPE);
         });
     }

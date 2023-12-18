@@ -2,7 +2,7 @@
 
 These pages document the usage of the Appium Connector for Testerra:
 
-- [Common.md](Common.md)
-- Automate mobile webpages
+- [Common](Common)
+- [Automate mobile webpages](Web)
 - Automate mobile apps
 - Automate Windows apps
