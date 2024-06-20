@@ -3,3 +3,4 @@
 * [Automate mobile apps](3%20MobileApps)
 * [Automate Windows apps with WinAppDriver](4%20WindowsApps)
 * [Experitest SeeTest module](5%20ExperitestSeeTest)
+* [Gestures and other features](6%20Gestures_features.md)

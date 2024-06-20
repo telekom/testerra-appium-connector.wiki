@@ -8,10 +8,10 @@ Gradle:
 
 ```groovy
 // Version from this module
-implementation 'io.testerra:appium:2.1'
+implementation 'io.testerra:appium:2.3'
 // Used Testerra version
-implementation 'io.testerra:driver-ui:2.1'
-implementation 'io.appium:java-client:7.3.0'
+implementation 'io.testerra:driver-ui:2.3'
+implementation 'io.appium:java-client:8.6.0'
 ```
 
 Maven:
@@ -21,18 +21,18 @@ Maven:
 <dependency>
     <groupId>io.testerra</groupId>
     <artifactId>appium</artifactId>
-    <version>2.1</version>
+    <version>2.3</version>
 </dependency>
 <!-- Used Testerra version -->
 <dependency>
     <groupId>io.testerra</groupId>
     <artifactId>driver-ui</artifactId>
-    <version>2.1</version>
+    <version>2.3</version>
 </dependency>
 <dependency>
     <groupId>io.appium</groupId>
     <artifactId>java-client</artifactId>
-    <version>7.3.0</version>
+    <version>8.6.0</version>
     <!-- Needed for correct Testerra logging -->
     <exclusions>
         <exclusion>
@@ -50,16 +50,19 @@ The connector uses the `AppiumDriver` that you can use to unlock appium related 
 *Appium test class*
 
 ```java
-public class ExampleTest extends TesterraTest {
+import eu.tsystems.mms.tic.testframework.utils.AppiumUtils;
+import org.openqa.selenium.ScreenOrientation;
+...
+
+public class ExampleTest extends TesterraTest implements WebDriverManagerProvider {
 
     @Test
     public void testT01_My_first_test() {
 
         WebDriver webDriver = WEB_DRIVER_MANAGER.getWebDriver();
-        WEB_DRIVER_MANAGER.unwrapWebDriver(webDriver, AppiumDriver.class).ifPresent(appiumDriver -> {
-            // Use Appium driver specific methods
-            appiumDriver.rotate(ScreenOrientation.LANDSCAPE);
-        });
+        AppiumDriver appiumDriver = new AppiumUtils().getAppiumDriver(webDriver);
+        // Use Appium driver specific methods
+        appiumDriver.rotate(ScreenOrientation.LANDSCAPE);
     }
 }
 ```

@@ -71,14 +71,17 @@ public class MainPage extends AppiumPage {
 }
 ````
 
-Please note: Sub elements with ``UiElement subElement = parentElement.find(By..)`` are not supported.
+Please note: 
+- Sub elements with ``UiElement subElement = parentElement.find(By..)`` are not supported.
+- If your UiElement is already created with a ``find(By..)`` method, the additional annotations will be ignored.
+- Find more information about the annotations: https://github.com/appium/java-client/blob/master/docs/Page-objects.md
 
 
 ### Pages with multiple implementations
 
 If you have different workflows in the Android and iOS app, you can implement OS specific page classes.
 
-At runtime the correct page class is used.
+At runtime the correct page class is used based on the current WebDriver instance.
 
 ````java
 

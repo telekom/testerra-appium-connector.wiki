@@ -1,5 +1,7 @@
 # WinAppDriver support
 
+___Please note:___ Currently we only support WinAppDriver up to Appium Connector version 2.2! 
+
 The Appium connector also supports automation of Windows application using the `WindowsDriver` in two setup scenarios.
 
 * Using an Appium-Server

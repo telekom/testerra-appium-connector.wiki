@@ -8,7 +8,7 @@ For Experitest SeeTest as Appium platform we provide the additional module ``app
 Gradle:
 
 ```groovy
-implementation 'io.testerra:appium-seetest:2.0'
+implementation 'io.testerra:appium-seetest:2.3'
 ```
 
 Maven:
@@ -17,7 +17,7 @@ Maven:
 <dependency>
     <groupId>io.testerra</groupId>
     <artifactId>appium-seetest</artifactId>
-    <version>2.0</version>
+    <version>2.3</version>
 </dependency>
 ```
 
@@ -37,14 +37,14 @@ tt.appium.seetest.video.onsuccess=true
 Add the following property:
 
 ```properties
-tt.appium.seetest.appium.version=1.22.3
+tt.appium.seetest.appium.version=2.2.2
 ```
 
 or with ``AppiumDriverRequest``
 
 `````java
 AppiumDriverRequest request = new AppiumDriverRequest();
-request.getDesiredCapabilities().setCapability("appiumVersion", "1.22.3");
+request.getDesiredCapabilities().setCapability("appiumVersion", "2.2.2");
 `````
 
 ## Properties
