@@ -10,7 +10,7 @@ Gradle:
 // Version from this module
 implementation 'io.testerra:appium:2.3'
 // Used Testerra version
-implementation 'io.testerra:driver-ui:2.3'
+implementation 'io.testerra:driver-ui:2.4'
 implementation 'io.appium:java-client:8.6.0'
 ```
 
@@ -27,7 +27,7 @@ Maven:
 <dependency>
     <groupId>io.testerra</groupId>
     <artifactId>driver-ui</artifactId>
-    <version>2.3</version>
+    <version>2.4</version>
 </dependency>
 <dependency>
     <groupId>io.appium</groupId>
