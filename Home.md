@@ -106,8 +106,6 @@ AppiumDriverRequest appiumRequest = new AppiumDriverRequest();
 appiumRequest.setAccessKey(String);
 appiumRequest.setDeviceQuery(String);
 appiumRequest.setServerUrl(URL);
-appiumRequest.setStartupTimeoutSeconds(int);
-appiumRequest.setReuseTimeoutSeconds(int);
 
 WebDriver appiumDriver = WEB_DRIVER_MANAGER.getWebDriver(appiumRequest);
 ```
