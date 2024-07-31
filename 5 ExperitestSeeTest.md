@@ -1,6 +1,6 @@
-# Using Experitest SeeTest as Appium server
+# Using digital.ai Continious Testing platform as Appium server
 
-For Experitest SeeTest as Appium platform we provide the additional module ``appium-seetest`` with the following features:
+For digital.ai Continious Testing platform (former Experitest SeeTest) as Appium platform we provide the additional module ``appium-seetest`` with the following features:
 
 * Video support
 * Define Appium version
@@ -8,7 +8,7 @@ For Experitest SeeTest as Appium platform we provide the additional module ``app
 Gradle:
 
 ```groovy
-implementation 'io.testerra:appium-seetest:2.3'
+implementation 'io.testerra:appium-seetest:2.4'
 ```
 
 Maven:
@@ -17,7 +17,7 @@ Maven:
 <dependency>
     <groupId>io.testerra</groupId>
     <artifactId>appium-seetest</artifactId>
-    <version>2.3</version>
+    <version>2.4</version>
 </dependency>
 ```
 

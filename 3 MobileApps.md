@@ -1,8 +1,68 @@
 # Automate mobile apps
 
-## Use a Android app
+You can easily setup your test configuration for testing mobile iOS or Android apps. 
 
-Setup a Android app with ``AppiumDriverRequest``
+Please note, that the Appium Connector only supports the engines `UiAutomator2` and `XCUITest`.
+
+## App settings
+
+### Global test config with ``WEB_DRIVER_MANAGER.setUserAgent(..)``:
+
+_(since 2.4)_
+
+All new created sessions use this settings depends on the platform of your device.
+
+````java
+import eu.tsystems.mms.tic.testframework.mobile.driver.AndroidConfig;
+import eu.tsystems.mms.tic.testframework.mobile.driver.IOSConfig;
+...
+
+WEB_DRIVER_MANAGER.setUserAgentConfig(Browsers.android, (AndroidConfig) options -> {
+    options.setApp("cloud:com.telekom.mms.cqa.mdc.androidapp/.HomeActivity");
+    options.setAppPackage("com.telekom.mms.cqa.mdc.androidapp");
+    options.setAppActivity(".HomeActivity");
+});
+
+WEB_DRIVER_MANAGER.setUserAgentConfig(Browsers.ios, (IOSConfig) options -> {
+    options.setApp("cloud:com.telekom.mms.cqa.mdc.iosapp");
+    options.setBundleId("com.telekom.mms.cqa.mdc.iosapp");
+});
+````
+
+You can switch the platform with the browser property:
+
+````properties
+tt.browser=android
+# or
+tt.browser=ios
+````
+
+
+### Local test config with ``AppiumDriverRequest``
+
+_since 2.4:_
+
+````java
+import io.appium.java_client.android.options.UiAutomator2Options;
+...
+
+AppiumDriverRequest request = new AppiumDriverRequest();
+
+// Excample for an Android app
+UiAutomator2Options options = new UiAutomator2Options();
+options.setApp("cloud:com.telekom.mms.cqa.mdc.androidapp/.HomeActivity");
+options.setAppPackage("com.telekom.mms.cqa.mdc.androidapp");
+options.setAppActivity(".HomeActivity");
+request.setCapabilities(options);
+
+WebDriver driver = WEB_DRIVER_MANAGER.getWebDriver(request);
+````
+
+Use `XCUITestOptions` for iOS apps.
+
+_only 2.3:_
+
+Please note, that classes like `MobileCapabilityType` or `AndroidMobileCapabilityType` were removed in Appium Client 9.x 
 
 ````java
 AppiumDriverRequest request = new AppiumDriverRequest();
@@ -13,8 +73,6 @@ request.getDesiredCapabilities().setCapability(AndroidMobileCapabilityType.APP_A
 // Set the automation engine
 request.setAppiumEngine("UiAutomator2");
 ````
-
-## Use a iOS app
 
 Setup a iOS app with ``AppiumDriverRequest``
 ````java
