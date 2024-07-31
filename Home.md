@@ -8,10 +8,11 @@ Gradle:
 
 ```groovy
 // Version from this module
-implementation 'io.testerra:appium:2.3'
+implementation 'io.testerra:appium:2.4'
 // Used Testerra version
-implementation 'io.testerra:driver-ui:2.4'
-implementation 'io.appium:java-client:8.6.0'
+implementation 'io.testerra:driver-ui:2.8'
+implementation 'io.testerra:report-ng:2.8'
+implementation 'io.appium:java-client:9.2.3'
 ```
 
 Maven:
@@ -21,18 +22,23 @@ Maven:
 <dependency>
     <groupId>io.testerra</groupId>
     <artifactId>appium</artifactId>
-    <version>2.3</version>
+    <version>2.4</version>
 </dependency>
 <!-- Used Testerra version -->
 <dependency>
     <groupId>io.testerra</groupId>
     <artifactId>driver-ui</artifactId>
-    <version>2.4</version>
+    <version>2.8</version>
+</dependency>
+<dependency>
+    <groupId>io.testerra</groupId>
+    <artifactId>report-ng</artifactId>
+    <version>2.8</version>
 </dependency>
 <dependency>
     <groupId>io.appium</groupId>
     <artifactId>java-client</artifactId>
-    <version>8.6.0</version>
+    <version>9.2.3</version>
     <!-- Needed for correct Testerra logging -->
     <exclusions>
         <exclusion>
