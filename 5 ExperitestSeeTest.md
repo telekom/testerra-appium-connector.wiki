@@ -44,7 +44,7 @@ or with ``AppiumDriverRequest``
 
 `````java
 AppiumDriverRequest request = new AppiumDriverRequest();
-request.getDesiredCapabilities().setCapability("appiumVersion", "2.2.2");
+request.getMutableCapabilities().setCapability("appiumVersion", "2.2.2");
 `````
 
 ## Properties
