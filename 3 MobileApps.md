@@ -38,9 +38,9 @@ tt.browser=ios
 ````
 
 
-### Local test config with ``AppiumDriverRequest``
+### Local test config with options for ``AppiumDriverRequest``
 
-_since 2.4:_
+(_since 2.4_)
 
 ````java
 import io.appium.java_client.android.options.UiAutomator2Options;
@@ -58,11 +58,13 @@ request.setCapabilities(options);
 WebDriver driver = WEB_DRIVER_MANAGER.getWebDriver(request);
 ````
 
-Use `XCUITestOptions` for iOS apps.
+Use `XCUITestOptions` for iOS apps in the same way.
 
-_only 2.3:_
+### Local config with desired caps
 
-Please note, that classes like `MobileCapabilityType` or `AndroidMobileCapabilityType` were removed in Appium Client 9.x 
+(_only 2.3_)
+
+Please note, that classes like `MobileCapabilityType` or `AndroidMobileCapabilityType` were removed in Appium Client 9.x! 
 
 ````java
 AppiumDriverRequest request = new AppiumDriverRequest();
