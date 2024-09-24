@@ -13,6 +13,7 @@ You can customize your mobile session with ``WEB_DRIVER_MANAGER.setUserAgent(..)
 ````java
 import eu.tsystems.mms.tic.testframework.appium.Browsers;
 import eu.tsystems.mms.tic.testframework.useragents.ChromeConfig;
+import eu.tsystems.mms.tic.testframework.mobile.driver.SafariMobileConfig;
 ...
 
 @BeforeSuite
@@ -22,9 +23,9 @@ public void initCaps() {
         options.setAcceptInsecureCerts(true);
     });
     
-    //Use the standard SafariOptions
-    WEB_DRIVER_MANAGER.setUserAgentConfig(Browsers.mobile_safari, (SafariConfig) options -> {
-        options.setAcceptInsecureCerts(true);
-    });        
+    //Use the io.appium.java_client.safari.options.SafariOptions from appium-client
+    WEB_DRIVER_MANAGER.setUserAgentConfig(Browsers.mobile_safari, (SafariMobileConfig) options -> {
+        options.acceptInsecureCerts();
+    });       
 }
 ````
