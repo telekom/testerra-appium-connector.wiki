@@ -17,7 +17,7 @@ Maven:
 <dependency>
     <groupId>io.testerra</groupId>
     <artifactId>appium-seetest</artifactId>
-    <version>2.4</version>
+    <version>2.5</version>
 </dependency>
 ```
 
